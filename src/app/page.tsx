@@ -258,7 +258,7 @@ export default function Page() {
           <React.Fragment key={section.id}>
             {section.rows[0]?.seats.length && (
               <div
-                className="mt-6 "
+                className="mb-6  gap-6"
                 style={{
                   position: "absolute",
                   top: (section.rows[0].seats[0].y - 30) * scale,
@@ -330,7 +330,7 @@ export default function Page() {
         <h2 className="text-lg font-bold mb-2">Live Summary</h2>
 
         {reservations.length > 0 ? (
-          <div className="space-y-2">
+          <div className="space-y-4">
             {reservations.map((r) => (
               <div key={r.id} className="flex justify-between items-center">
                 <span className="truncate">{r.label}</span>
@@ -338,7 +338,7 @@ export default function Page() {
                   <span>${r.price}</span>
                   <button
                     onClick={() => handleCancelReservation(r.id)}
-                    className="text-red-400 hover:text-red-600 font-bold"
+                    className="text-red-400 hover:text-red-600 font-bold text-3xl"
                     title="Cancel reservation"
                   >
                     ✕
